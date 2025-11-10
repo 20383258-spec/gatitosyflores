@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gatitos y Flores</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #f8cdda;
+            background-image: linear-gradient(315deg, #f8cdda 0%, #1d2b64 74%);
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: #ffffffcc;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 10px;
+            color: #1d2b64;
+        }
+
+        .card p {
+            margin: 0 10px 15px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1d2b64;
+            color: white;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🐱 Gatitos y Flores 🌸</h1>
+        <p>Un rincón lleno de ternura y naturaleza</p>
+    </header>
+
+    <main>
+        <section class="gallery">
+
+            <div class="card">
+                <img src="img/gatito flores rosa.jpg" alt="Gatito entre flores">
+                <h3>Gatito entre margaritas</h3>
+                <p>Este curioso gatito disfruta de una tarde soleada rodeado de flores amarillas.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/gatotravieso.jpg" alt="Gatito blanco con flores">
+                <h3>Blanco como el jazmín</h3>
+                <p>Un adorable minino de pelaje blanco posa junto a un ramo de jazmines.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/gatito mimido" alt="Gatito dormido en flores rosadas">
+                <h3>Sueño entre pétalos</h3>
+                <p>Este pequeño duerme plácidamente sobre una cama de flores rosadas.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/margarita.jpeg" alt="Gatito curioso con flores silvestres">
+                <h3>Curioso entre flores silvestres</h3>
+                <p>Un gatito curioso explora el jardín lleno de flores de colores vibrantes.</p>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Hecho con 💕 por un amante de los gatos y la naturaleza.</p>
+    </footer>
+
+</body>
+</html>
